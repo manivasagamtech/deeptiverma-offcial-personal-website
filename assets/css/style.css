@@ -1330,3 +1330,20 @@ h1, h2, h3, .display {
 @media (max-width: 640px) {
   .gallery.two { grid-template-columns: 1fr; }
 }
+
+/* "Lessons inside" two-column checklist */
+.lessons-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 1.5rem 0 0.7rem;
+}
+.checklist.lessons {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.55rem 1.6rem;
+  margin-top: 0.2rem;
+}
+.checklist.lessons li { font-size: 0.95rem; }
+@media (max-width: 560px) {
+  .checklist.lessons { grid-template-columns: 1fr; }
+}
