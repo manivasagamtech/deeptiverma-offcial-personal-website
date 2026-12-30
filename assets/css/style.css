@@ -476,7 +476,7 @@ h1, h2, h3, .display {
 .card h3 { font-size: 1.45rem; margin-bottom: 0.6rem; }
 .card p { color: var(--muted); font-size: 0.95rem; }
 
-.card .card-link {
+.card-link {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
@@ -486,8 +486,10 @@ h1, h2, h3, .display {
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
-.card .card-link svg { width: 13px; height: 13px; transition: transform 0.25s ease; }
-.card .card-link:hover svg { transform: translateX(4px); }
+.card-link svg { width: 13px; height: 13px; flex: none; transition: transform 0.25s ease; }
+.card-link:hover svg { transform: translateX(4px); }
+/* In the book-buy row the link sits inline with the button, no top margin */
+.book-buy .card-link { margin-top: 0; }
 
 .tag-list {
   display: flex;
